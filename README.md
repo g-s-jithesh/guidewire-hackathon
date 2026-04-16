@@ -1,7 +1,7 @@
 # 🛡️ Kavach AI: The Climate-Adaptive Wage Protocol (CAWP)
 
 > **"Built with humans, not just prompts."**
-> Kavach AI moves beyond the "GigShield" template. It is an opinionated, scientifically-driven preservation layer for India's gig economy delivery partners.
+> Kavach AI moves beyond the "GigShield" template. It is a scientifically-driven preservation layer for India's gig economy delivery partners.
 
 ## 🚀 Why Kavach AI is Different (Phase 2 Perspective)
 
